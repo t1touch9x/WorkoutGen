@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Your Workout</title>
+</head>
+<body>
+    <h1>{{ level }} Workout</h1>
+    <ul>
+
+        {% for exercise in workout %}
+            <li>{{ exercise }}</li>
+        {% endfor %}
+
+    </ul>
+    <a href="/">Back</a>
+
+
+
+
+</body>
+</html>
